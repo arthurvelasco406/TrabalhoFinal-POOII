@@ -1,0 +1,14 @@
+/*
+ * Empty Stylesheet file.
+ */
+
+.mainFxmlClass {
+
+}
+
+.vermelho {
+    -fx-background-color: red;
+}
+.azul {
+    -fx-background-color: blue;
+}

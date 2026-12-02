@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="627.0" prefWidth="740.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
+      <TextField fx:id="txtNome" layoutX="22.0" layoutY="27.0" prefHeight="35.0" prefWidth="501.0" promptText="Nome" styleClass="formInput textField">
+         <font>
+            <Font name="Arial" size="14.0" />
+         </font>
+      </TextField>
+      <TextArea fx:id="txtObservacoes" layoutX="22.0" layoutY="335.0" prefHeight="283.0" prefWidth="578.0" promptText="Digite as observações aqui" styleClass="formInput">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </TextArea>
+      <TextField fx:id="txtDataNascimento" layoutX="556.0" layoutY="27.0" prefHeight="35.0" promptText="Data de Nascimento" styleClass="formInput textField">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </TextField>
+      <RadioButton fx:id="radioSexoM" layoutX="23.0" layoutY="95.0" mnemonicParsing="false" prefHeight="35.0" prefWidth="96.0" selected="true" text="Masculino">
+         <font>
+            <Font name="Arial" size="14.0" />
+         </font>
+         <toggleGroup>
+            <ToggleGroup fx:id="radioGroupSexo" />
+         </toggleGroup>
+      </RadioButton>
+      <RadioButton fx:id="radioSexoF" layoutX="133.0" layoutY="95.0" mnemonicParsing="false" prefHeight="35.0" prefWidth="114.0" text="Feminino" toggleGroup="$radioGroupSexo">
+         <font>
+            <Font name="Arial" size="14.0" />
+         </font>
+      </RadioButton>
+      <TextField fx:id="txtEndereco" layoutX="269.0" layoutY="87.0" prefHeight="35.0" prefWidth="253.0" promptText="Endereço" styleClass="formInput textField">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="txtTelefone" layoutX="556.0" layoutY="87.0" prefHeight="35.0" prefWidth="183.0" promptText="Telefone" styleClass="formInput textField">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </TextField>
+      <ComboBox fx:id="cboxEstadoCivil" layoutX="22.0" layoutY="149.0" prefHeight="35.0" prefWidth="201.0" promptText="Estado Civil" styleClass="formInput" />
+      <TextField fx:id="txtEmail" layoutX="268.0" layoutY="149.0" prefHeight="35.0" prefWidth="253.0" promptText="E-mail" styleClass="formInput textField">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="txtCpf" layoutX="557.0" layoutY="149.0" prefHeight="35.0" prefWidth="183.0" promptText="CPF" styleClass="formInput textField">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="txtDataEntrada" layoutX="22.0" layoutY="213.0" prefHeight="35.0" promptText="Data de Entrada" styleClass="formInput textField">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="txtDataBatismo" layoutX="216.0" layoutY="213.0" prefHeight="35.0" promptText="Data de Batismo" styleClass="formInput textField">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </TextField>
+      <ComboBox fx:id="cboxSituacao" layoutX="409.0" layoutY="213.0" prefHeight="35.0" prefWidth="114.0" promptText="Situação" styleClass="formInput" />
+      <RadioButton fx:id="radioDizimoSim" layoutX="598.0" layoutY="237.0" mnemonicParsing="false" prefHeight="35.0" prefWidth="89.0" text="Sim">
+         <font>
+            <Font name="Arial" size="14.0" />
+         </font>
+         <toggleGroup>
+            <ToggleGroup fx:id="radioGroupDizimista" />
+         </toggleGroup>
+      </RadioButton>
+      <RadioButton fx:id="radioDizimoNao" layoutX="598.0" layoutY="272.0" mnemonicParsing="false" prefHeight="35.0" prefWidth="89.0" selected="true" text="Não" toggleGroup="$radioGroupDizimista">
+         <font>
+            <Font name="Arial" size="14.0" />
+         </font>
+      </RadioButton>
+      <ComboBox fx:id="cboxCargo" layoutX="22.0" layoutY="272.0" prefHeight="35.0" prefWidth="218.0" promptText="Cargo" styleClass="formInput" />
+      
+      <Label layoutX="23.0" layoutY="79.0" text="Sexo">
+         <font>
+            <Font name="Arial" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="598.0" layoutY="213.0" text="Dizimista">
+         <font>
+            <Font name="Arial" size="14.0" />
+         </font>
+      </Label>
+</AnchorPane>

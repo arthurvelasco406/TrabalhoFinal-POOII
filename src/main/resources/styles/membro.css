@@ -1,0 +1,58 @@
+
+#vBoxPreviaMembro{
+    -fx-background-color: #525252;
+}
+
+/*Filtro (talvez criar um arquivo css separado só para o filtro)*/
+.label{
+    -fx-text-fill: #FFFFFF;
+}
+
+#filterLabelHeader{
+    -fx-padding: 10px;
+    -fx-background-color: #525252;
+}
+
+#filterHboxLabelHeader{
+    -fx-alignment: center-left;
+    -fx-spacing: 80px;
+}
+
+#labelTotalQtd{
+    -fx-alignment: center;
+}
+
+#vboxBtnFilter{
+    -fx-padding-left: 20px;
+    -fx-padding-right: 20px
+}
+
+.hboxBtnFilter{
+    -fx-spacing: 20px;
+    -fx-alignment: center;
+}
+
+#btnFilterHomens{
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #0C87DF, #074979);
+}
+
+#btnFilterMulheres{
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #CB6CE6, #713C80);
+
+}
+
+#btnFilterCriancas{
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #FFBD59, #997135);
+}
+
+#btnFilterJovens{
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #ED945C, #875435);
+}
+
+#btnFilterAdultos{
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #FE6467, #983C3D);
+}
+
+#btnFilterIdosos{
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #8E5D3A, #281A10);
+}
