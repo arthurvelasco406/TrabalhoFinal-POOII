@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="Infinity" maxWidth="Infinity" prefHeight="800.0" prefWidth="1280.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.org.churcherp.churcherpbeta.controller.secretaria.MembroController">
+
+    <stylesheets>
+        <URL value="@../../../../../../styles/padrao.css" />
+        <URL value="@../../../../../../styles/membro.css" />
+    </stylesheets>
+
+    <top>
+        <fx:include source="../components/Header.fxml" />
+    </top>
+
+    <left>
+        <fx:include source="../components/MenuLateral.fxml" />
+    </left>
+    <center>
+        <VBox alignment="TOP_CENTER" BorderPane.alignment="CENTER">
+
+            <AnchorPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" BorderPane.alignment="TOP_LEFT">
+
+                <VBox alignment="CENTER_LEFT" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="710.0" prefWidth="1120.0" spacing="50.0">
+
+                    <HBox alignment="CENTER" maxWidth="1.7976931348623157E308" minWidth="500.0" prefWidth="500.0" VBox.vgrow="ALWAYS">
+                        <fx:include source="../components/SecretariaMenu.fxml" />
+                    </HBox>
+
+                    <HBox alignment="CENTER" spacing="30.0">
+                        <!-- Filtro -->
+                        <VBox alignment="CENTER">
+                            <VBox layoutX="64.0" layoutY="253.0" prefHeight="263.0" prefWidth="182.0">
+                                <children>
+                                    <Label fx:id="filterLabelHeader" prefHeight="30.0" prefWidth="182.0">
+                                        <graphic>
+                                            <HBox fx:id="filterHboxLabelHeader" prefHeight="73.0" prefWidth="360.0">
+                                                <children>
+                                                    <Label fx:id="labelTotal" prefHeight="17.0" prefWidth="60.0" text="Total">
+                                                        <font>
+                                                            <Font name="Arial" size="14.0" />
+                                                        </font>
+                                                    </Label>
+                                                    <Label fx:id="labelTotalQtd" layoutX="10.0" layoutY="10.0" prefHeight="16.0" prefWidth="44.0">
+                                                        <font>
+                                                            <Font name="Arial Bold" size="14.0" />
+                                                        </font>
+                                                    </Label>
+                                                </children>
+                                            </HBox>
+                                        </graphic>
+                                    </Label>
+                                    <VBox fx:id="vboxBtnFilter" prefHeight="240.0" prefWidth="218.0">
+                                        <children>
+                                            <HBox prefHeight="100.0" prefWidth="200.0" styleClass="hboxBtnFilter">
+                                                <children>
+                                                    <Button fx:id="btnFilterHomens" mnemonicParsing="false" onAction="#filtrarHomens" prefHeight="60.0" prefWidth="90.0">
+                                                        <graphic>
+                                                            <VBox prefHeight="167.0" prefWidth="193.0">
+                                                                <children>
+                                                                    <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="41.0" prefWidth="200.0" text="Homens">
+                                                                        <font>
+                                                                            <Font name="Arial" size="12.0" />
+                                                                        </font>
+                                                                    </Label>
+                                                                    <Label fx:id="labelBtnHomensQtd" alignment="CENTER" contentDisplay="CENTER" layoutX="10.0" layoutY="10.0" prefHeight="75.0" prefWidth="190.0">
+                                                                        <font>
+                                                                            <Font name="Arial Bold" size="18.0" />
+                                                                        </font>
+                                                                    </Label>
+                                                                </children>
+                                                            </VBox>
+                                                        </graphic>
+                                                    </Button>
+                                                    <Button fx:id="btnFilterMulheres" layoutX="10.0" layoutY="10.0" mnemonicParsing="false" onAction="#filtrarMulheres" prefHeight="60.0" prefWidth="90.0">
+                                                        <graphic>
+                                                            <VBox prefHeight="167.0" prefWidth="193.0">
+                                                                <children>
+                                                                    <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="41.0" prefWidth="200.0" text="Mulheres">
+                                                                        <font>
+                                                                            <Font name="Arial" size="12.0" />
+                                                                        </font>
+                                                                    </Label>
+                                                                    <Label fx:id="labelBtnMulheresQtd" alignment="CENTER" contentDisplay="CENTER" layoutX="10.0" layoutY="10.0" prefHeight="75.0" prefWidth="190.0">
+                                                                        <font>
+                                                                            <Font name="Arial Bold" size="18.0" />
+                                                                        </font>
+                                                                    </Label>
+                                                                </children>
+                                                            </VBox>
+                                                        </graphic>
+                                                    </Button>
+                                                </children>
+                                            </HBox>
+                                            <HBox layoutX="10.0" layoutY="10.0" prefHeight="100.0" prefWidth="200.0" styleClass="hboxBtnFilter">
+                                                <children>
+                                                    <Button fx:id="btnFilterCriancas" mnemonicParsing="false" onAction="#filtrarCriancas" prefHeight="60.0" prefWidth="90.0">
+                                                        <graphic>
+                                                            <VBox prefHeight="167.0" prefWidth="193.0">
+                                                                <children>
+                                                                    <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="41.0" prefWidth="200.0" text="Crianças">
+                                                                        <font>
+                                                                            <Font name="Arial" size="12.0" />
+                                                                        </font>
+                                                                    </Label>
+                                                                    <Label fx:id="labelBtnCriancasQtd" alignment="CENTER" contentDisplay="CENTER" layoutX="10.0" layoutY="10.0" prefHeight="75.0" prefWidth="190.0">
+                                                                        <font>
+                                                                            <Font name="Arial Bold" size="18.0" />
+                                                                        </font>
+                                                                    </Label>
+                                                                </children>
+                                                            </VBox>
+                                                        </graphic>
+                                                    </Button>
+                                                    <Button fx:id="btnFilterJovens" layoutX="10.0" layoutY="10.0" mnemonicParsing="false" onAction="#filtrarAdolescentes" prefHeight="60.0" prefWidth="90.0">
+                                                        <graphic>
+                                                            <VBox prefHeight="167.0" prefWidth="193.0">
+                                                                <children>
+                                                                    <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="41.0" prefWidth="200.0" text="Adolescentes">
+                                                                        <font>
+                                                                            <Font name="Arial" size="12.0" />
+                                                                        </font>
+                                                                    </Label>
+                                                                    <Label fx:id="labelBtnAdolescentesQtd" alignment="CENTER" contentDisplay="CENTER" layoutX="10.0" layoutY="10.0" prefHeight="75.0" prefWidth="190.0">
+                                                                        <font>
+                                                                            <Font name="Arial Bold" size="18.0" />
+                                                                        </font>
+                                                                    </Label>
+                                                                </children>
+                                                            </VBox>
+                                                        </graphic>
+                                                    </Button>
+                                                </children>
+                                            </HBox>
+                                            <HBox layoutX="10.0" layoutY="110.0" prefHeight="100.0" prefWidth="218.0" styleClass="hboxBtnFilter">
+                                                <children>
+                                                    <Button fx:id="btnFilterAdultos" mnemonicParsing="false" onAction="#filtrarAdultos" prefHeight="60.0" prefWidth="90.0">
+                                                        <graphic>
+                                                            <VBox prefHeight="167.0" prefWidth="193.0">
+                                                                <children>
+                                                                    <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="41.0" prefWidth="200.0" text="Adultos">
+                                                                        <font>
+                                                                            <Font name="Arial" size="12.0" />
+                                                                        </font>
+                                                                    </Label>
+                                                                    <Label fx:id="labelBtnAdultosQtd" alignment="CENTER" contentDisplay="CENTER" layoutX="10.0" layoutY="10.0" prefHeight="75.0" prefWidth="190.0">
+                                                                        <font>
+                                                                            <Font name="Arial Bold" size="18.0" />
+                                                                        </font>
+                                                                    </Label>
+                                                                </children>
+                                                            </VBox>
+                                                        </graphic>
+                                                    </Button>
+                                                    <Button fx:id="btnFilterIdosos" layoutX="10.0" layoutY="10.0" mnemonicParsing="false" onAction="#filtrarIdosos" prefHeight="60.0" prefWidth="90.0">
+                                                        <graphic>
+                                                            <VBox prefHeight="167.0" prefWidth="193.0">
+                                                                <children>
+                                                                    <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="41.0" prefWidth="200.0" text="Idosos">
+                                                                        <font>
+                                                                            <Font name="Arial" size="12.0" />
+                                                                        </font>
+                                                                    </Label>
+                                                                    <Label fx:id="labelBtnIdososQtd" alignment="CENTER" contentDisplay="CENTER" layoutX="10.0" layoutY="10.0" prefHeight="75.0" prefWidth="190.0">
+                                                                        <font>
+                                                                            <Font name="Arial Bold" size="18.0" />
+                                                                        </font>
+                                                                    </Label>
+                                                                </children>
+                                                            </VBox>
+                                                        </graphic>
+                                                    </Button>
+                                                </children>
+                                            </HBox>
+                                        </children>
+                                    </VBox>
+                                </children>
+                            </VBox>
+                            <Button fx:id="btnLimparFiltros" layoutX="110.0" layoutY="531.0" mnemonicParsing="false" onAction="#listarTodosMembros" prefHeight="25.0" prefWidth="90.0" text="Limpar Filtros" />
+                        </VBox>
+                        <VBox alignment="CENTER" spacing="20.0">
+                            <HBox prefWidth="417.0" spacing="10.0">
+                                <children>
+                                    <TextField fx:id="txtFilterNome" accessibleText="Digite o nome do membro" maxWidth="1.7976931348623157E308" prefHeight="35.0" prefWidth="310.0" styleClass="textField" HBox.hgrow="ALWAYS" />
+                                    <Button fx:id="btnBuscar" mnemonicParsing="false" onAction="#buscarMembro" prefHeight="35.0" prefWidth="83.0" text="Buscar">
+                                        <font>
+                                            <Font name="Arial" size="14.0" />
+                                        </font>
+                                    </Button>
+                                </children>
+                            </HBox>
+
+                            <TableView fx:id="tableMembros" layoutX="292.0" layoutY="149.0" onMouseClicked="#tableRowClick" prefHeight="470.0" prefWidth="417.0">
+                                <columns>
+                                    <TableColumn fx:id="colNome" prefWidth="223.0" text="Nome" />
+                                    <TableColumn fx:id="colTelefone" prefWidth="118.0" text="Telefone" />
+                                    <TableColumn fx:id="colIdade" prefWidth="75.0" text="Idade" />
+                                </columns>
+                            </TableView>
+                            <Button fx:id="btnNovo" layoutX="439.0" layoutY="636.0" mnemonicParsing="false" onAction="#openCadastroMembro" prefHeight="49.0" prefWidth="123.0" text="Novo+">
+                                <font>
+                                    <Font name="Arial" size="14.0" />
+                                </font>
+                            </Button>
+                        </VBox>
+
+                        <VBox alignment="CENTER">
+                            <VBox fx:id="vBoxPreviaMembro" layoutX="788.0" layoutY="149.0" prefHeight="407.0" prefWidth="268.0">
+                                <children>
+                                    <ImageView fx:id="imgFotoPerfil" fitHeight="270.0" fitWidth="248.0" pickOnBounds="true" preserveRatio="true">
+                                        <image>
+                                            <Image url="@../../../../../../assets/images/perfil-vazio.png" />
+                                        </image>
+                                        <VBox.margin>
+                                            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                        </VBox.margin>
+
+                                    </ImageView>
+                                    <Label fx:id="labelNomePrevia" prefHeight="28.0" prefWidth="248.0" textFill="WHITE">
+                                        <VBox.margin>
+                                            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                        </VBox.margin>
+                                    </Label>
+                                    <Label fx:id="labelSituacaoPrevia" prefHeight="28.0" prefWidth="248.0" textFill="WHITE">
+                                        <VBox.margin>
+                                            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                        </VBox.margin>
+                                    </Label>
+                                    <Label fx:id="labelCargoPrevia" layoutX="20.0" layoutY="358.0" prefHeight="28.0" prefWidth="248.0" textFill="WHITE">
+                                        <VBox.margin>
+                                            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                        </VBox.margin>
+                                    </Label>
+                                </children>
+                            </VBox>
+                            <Button fx:id="btnEditarMembro" disable="true" layoutX="861.0" layoutY="569.0" mnemonicParsing="false" onAction="#openEditarMembro" prefHeight="49.0" prefWidth="123.0" text="Editar">
+                                <font>
+                                    <Font name="Arial" size="14.0" />
+                                </font>
+                            </Button>
+                        </VBox>
+                    </HBox>
+                    <padding>
+                        <Insets left="20.0" right="20.0" />
+                    </padding>
+                </VBox>
+
+            </AnchorPane>
+        </VBox>
+    </center>
+
+</BorderPane>

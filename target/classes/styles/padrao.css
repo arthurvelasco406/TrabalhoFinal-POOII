@@ -1,0 +1,17 @@
+
+Button{
+    -fx-cursor: hand;
+}
+
+.btnMenu{
+    -fx-background-color: #525252;
+    -fx-border: none;
+}
+
+#vboxMenu{
+    -fx-background-color: #D9D9D9;
+}
+
+.red{
+    -fx-background-color: red;
+}

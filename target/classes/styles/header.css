@@ -1,0 +1,18 @@
+#hBoxHeader{
+    -fx-background-color: #525252;
+}
+
+#btnSair{
+    -fx-background-color: #525252;
+    -fx-border-color: #ff3a3a;
+    -fx-border-radius: 50px;
+    -fx-cursor: hand;
+}
+
+.componentHeader {
+    -fx-margin-right: 100px;
+}
+
+/*#labelHeader{*/
+/*    -fx-background-color: red;*/
+/*}*/
